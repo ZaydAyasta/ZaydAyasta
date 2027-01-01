@@ -49,36 +49,36 @@
   </g>
 
   <g aria-hidden="true">
-    <rect x="362" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="370.5" y="184" width="5.5" height="28" rx="1.5" fill="#A78BFA" opacity="1"/>
+    <rect x="362" y="184" width="5.5" height="28" rx="1.5" fill="#A78BFA" opacity="1"/>
+    <rect x="370.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="379" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="387.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
+    <rect x="387.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
     <rect x="396" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
     <rect x="404.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
-    <rect x="413" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
+    <rect x="413" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="421.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="430" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="438.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="447" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="455.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="464" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="472.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="481" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
+    <rect x="472.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
+    <rect x="481" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="489.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="498" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="506.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="515" y="191" width="5.5" height="21" rx="1.5" fill="#A78BFA" opacity="0.82"/>
+    <rect x="506.5" y="191" width="5.5" height="21" rx="1.5" fill="#A78BFA" opacity="0.82"/>
+    <rect x="515" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="523.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="532" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="540.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
     <rect x="549" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="557.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="566" y="184" width="5.5" height="28" rx="1.5" fill="#A78BFA" opacity="1"/>
+    <rect x="557.5" y="184" width="5.5" height="28" rx="1.5" fill="#A78BFA" opacity="1"/>
+    <rect x="566" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
     <rect x="574.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
     <rect x="583" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
-    <rect x="591.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
-    <rect x="600" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
-    <rect x="608.5" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
+    <rect x="591.5" y="203" width="5.5" height="9" rx="1.5" fill="#A78BFA" opacity="0.48"/>
+    <rect x="600" y="197" width="5.5" height="15" rx="1.5" fill="#A78BFA" opacity="0.65"/>
+    <rect x="608.5" y="210" width="5.5" height="2" rx="1.5" fill="#8B949E" opacity="0.55"/>
   </g>
 
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 24 640 334" width="264" height="152" fill="none" x="658" y="59" color="#F3F4F6" style="--raccoon-cursor: #A78BFA">
